@@ -32,7 +32,7 @@ libraryDependencies ++= Seq(
 
   // ZIO
   "dev.zio" %% "zio" % "2.1.13",
-  "dev.zio" %% "zio-prelude"  % "1.0.0-RC35",
+  "dev.zio" %% "zio-prelude"  % "1.0.0-RC38",
 
   // algebra
   "org.typelevel" %% "algebra" % "2.12.0",
