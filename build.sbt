@@ -43,7 +43,7 @@ libraryDependencies ++= Seq(
   "com.chuusai" %% "shapeless" % "2.3.12",
 
   // tofu
-  "tf.tofu" %% "tofu" % "0.13.6",
+  "tf.tofu" %% "tofu" % "0.13.7",
 
   // izumi
   "io.7mind.izumi" %% "fundamentals-bio" % "1.2.16",
